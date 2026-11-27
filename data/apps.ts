@@ -149,6 +149,91 @@ export const apps: AppConfig[] = [
     ]
   },
   {
+    slug: "widgets",
+    name: "Widgets: Clock, Photo, Weather",
+    description: "Aesthetic home screen widgets: clock, calendar, photo, weather and more, fully customizable",
+    developer: "Enlistech",
+    supportEmail: "support@enlistech.com",
+    website: "https://legal.enlistech.com",
+    packageName: "com.enlistech.widgets",
+    category: "Personalization",
+    icon: "LayoutGrid",
+    version: "1.0",
+    lastUpdated: "November 2026",
+
+    permissions: [
+      "Internet",
+      "Network State",
+      "Calendar (read only, optional: only asked when you add an Agenda widget)",
+      "Google Play Billing"
+    ],
+
+    collects: [
+      "Widget designs and settings you choose (colors, fonts, sizes, cities, countdown dates), stored locally only",
+      "Notes, habit names, countdown titles and photo captions you type, stored locally only",
+      "Photos you pick for photo widgets, copied into the app's private storage on your device only",
+      "Habit check-ins and counter taps (for example glasses of water), stored locally only",
+      "Calendar events, read on your device to draw the Agenda widget and never stored or sent anywhere",
+      "Weather city you choose: the city name you search and its coordinates are sent to Open-Meteo to fetch the forecast",
+      "App preferences (theme, dark mode, wallpaper colors)",
+      "Subscription status (whether Enlistech Pro is active), received from Google Play and kept on your device"
+    ],
+
+    sharesData: false,
+    sharesDataDetails: "Enlistech Widgets does not sell or share your data and has no servers of its own. To show weather, the app sends the city name you search for and the chosen city's coordinates to Open-Meteo, a free weather service, which also sees your IP address as part of any internet request. Your device location is never used. Photos, notes, habits and calendar events never leave your device.",
+    analytics: false,
+    analyticsProvider: "",
+    ads: false,
+    adsProvider: "",
+    inAppPurchases: true,
+    inAppPurchasesDetails: "Optional \"Enlistech Pro\" auto-renewing subscription (monthly or yearly, with a free trial where offered) that unlocks the Liquid Glass theme, premium widget designs and setups, and custom colors. Payments are processed entirely by Google Play Billing; Enlistech Widgets never sees or stores your payment details. The app only receives confirmation that your subscription is active, keeps that on your device, and lets you restore it from the Pro screen > Restore purchases. Cancel anytime in Google Play > Subscriptions.",
+    accountRequired: false,
+    accountDeletion: false,
+    faqs: [
+      {
+        question: "Does Enlistech Widgets upload my photos, notes or calendar?",
+        answer: "No. Photos you pick, notes, habits and counters are saved only on your device. Calendar events are read on your device to draw the Agenda widget and are never stored or sent anywhere."
+      },
+      {
+        question: "Why does the weather widget need the internet, and does it use my location?",
+        answer: "Weather comes from Open-Meteo, a free forecast service. You choose a city by name, and only that city's name and coordinates are sent. The app never asks for or uses your device location."
+      },
+      {
+        question: "Why does the app ask for calendar access?",
+        answer: "Only if you add an Agenda widget, so it can show your upcoming events. All other widgets work without it, and you can revoke it anytime in Android Settings > Apps > Enlistech Widgets > Permissions."
+      },
+      {
+        question: "Are there ads or tracking?",
+        answer: "No. Enlistech Widgets has no ads, no analytics and no tracking SDKs."
+      },
+      {
+        question: "Do I need an account?",
+        answer: "No. There is no sign-up or login, so there is no account to delete. Your data stays on your device."
+      },
+      {
+        question: "How does Enlistech Pro work?",
+        answer: "Pro is an optional subscription billed through Google Play. It unlocks Liquid Glass, premium designs and custom colors. Cancel anytime in Google Play > Subscriptions; on a new phone, open the Pro screen and tap Restore purchases with the same Google account."
+      }
+    ],
+
+    platforms: ["Android"],
+    thirdParties: [
+      { name: "Open-Meteo", purpose: "Weather forecasts and city search (receives the city you choose and your IP address)", policyUrl: "https://open-meteo.com/en/terms" },
+      { name: "Google Play Billing", purpose: "Subscription payments", policyUrl: "https://policies.google.com/privacy" }
+    ],
+    consent: "No ad or tracking consent is needed because the app has no ads or analytics. Calendar access is requested only when you add an Agenda widget and can be denied or revoked at any time.",
+    userControls: [
+      "Remove a widget from your home screen: its settings, notes and counts are deleted from the app",
+      "Photos no widget uses anymore are deleted automatically the next time the app runs (kept 24 hours first, in case you are still editing)",
+      "Android Settings > Apps > Enlistech Widgets > Permissions: revoke calendar access",
+      "Android Settings > Apps > Enlistech Widgets > Storage > Clear data, or uninstall: deletes all app data",
+      "Google Play > Subscriptions: cancel or manage Enlistech Pro"
+    ],
+    dataRetention: "Widget settings, notes, photos and habit data stay on the device until you remove the widget, clear app data or uninstall. Cached weather is refreshed about once an hour while a weather widget is placed. Open-Meteo handles request data under its own terms.",
+    childrenPrivacy: "Enlistech Widgets is not directed at children under 13 and does not knowingly collect their personal data."
+  }
+  ,
+  {
     slug: "datamanager",
     name: "Data Usage Manager",
     description: "Advanced Data Usage Monitor & Network Statistics Tracker",
