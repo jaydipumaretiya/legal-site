@@ -99,36 +99,35 @@ export const apps: AppConfig[] = [
     "icon": "Hourglass",
     "version": "1.0.0",
     "lastUpdated": "December 2026",
-
     "permissions": [
       "Usage Access (optional, to show screen time)",
       "Set Wallpaper (only when you choose Match phone wallpaper)",
       "See installed apps that can be launched (package visibility for the app list)",
-      "Home app (only if you set Stillo as your default launcher)"
+      "Home app (only if you set Stillo as your default launcher)",
+      "Google Play Billing (for the optional Pro purchase)"
     ],
-
     "collects": [
       "List of apps installed on your device, read on the device to show your app drawer, never stored or sent anywhere",
       "Your home screen apps and which apps you chose to pause, stored locally only",
       "Pause history (which paused app you tried to open, when, and whether you opened it or turned back), stored locally only",
       "Screen time per app, read on the device from Android usage access only if you allow it, never stored or sent anywhere",
-      "Look and feel preferences (theme, background, font, text size, clock and date style, pause length), stored locally only"
+      "Look and feel preferences (theme, background, font, text size, clock and date style, pause length), stored locally only",
+      "Whether you own Stillo Pro, confirmed by Google Play and stored locally only"
     ],
-
     "sharesData": false,
-    "sharesDataDetails": "Stillo does not collect, sell or share any data. The app has no internet permission, no servers, no accounts, no ads and no analytics, so nothing you do in Stillo can leave your phone through the app. Everything it uses is read and kept on your device.",
+    "sharesDataDetails": "Stillo does not sell or share your data and has no servers, accounts, ads or analytics. Your apps, pauses and screen time are read and kept on your device. The only part that talks to Google is the optional Stillo Pro purchase: it is handled by Google Play, and the Google Play Billing Library may send its own diagnostic data to Google under Google's privacy policy.",
     "analytics": false,
     "analyticsProvider": "",
     "ads": false,
     "adsProvider": "",
-    "inAppPurchases": false,
-    "inAppPurchasesDetails": "",
+    "inAppPurchases": true,
+    "inAppPurchasesDetails": "Optional one-time \"Stillo Pro\" purchase that unlocks pauses on more than 3 apps and clock and date styles. Payments are processed entirely by Google Play Billing; Stillo never sees or stores your payment details. The app only receives confirmation that you own Pro, keeps that on your device, and lets you restore it on a new device from Settings > Stillo Pro > Restore purchase.",
     "accountRequired": false,
     "accountDeletion": false,
     "faqs": [
       {
         "question": "Does Stillo send my app usage or screen time anywhere?",
-        "answer": "No. Stillo has no internet permission, so it cannot send data off your phone. Screen time is read from Android on your device each time it is shown and is never uploaded."
+        "answer": "No. Screen time, your apps and your pauses are read and kept on your device and are never uploaded. Only the optional Pro purchase talks to Google Play."
       },
       {
         "question": "Why does Stillo ask for usage access?",
@@ -149,11 +148,22 @@ export const apps: AppConfig[] = [
       {
         "question": "How do I delete my Stillo data?",
         "answer": "Open Android Settings > Apps > Stillo > Storage and tap Clear storage, or uninstall Stillo. This removes your home screen apps, pause settings, pause history and preferences."
+      },
+      {
+        "question": "How does Stillo Pro work?",
+        "answer": "Stillo is free with pauses on up to 3 apps. Stillo Pro is a one-time purchase, not a subscription, that removes that limit and unlocks clock and date styles. Payment is handled by Google Play. On a new phone, open Settings > Stillo Pro > Restore purchase with the same Google account."
       }
     ],
-
-    "platforms": ["Android"],
-    "thirdParties": [],
+    "platforms": [
+      "Android"
+    ],
+    "thirdParties": [
+      {
+        "name": "Google Play Billing",
+        "purpose": "Optional Stillo Pro purchase and its diagnostics",
+        "policyUrl": "https://policies.google.com/privacy"
+      }
+    ],
     "consent": "Stillo asks before it uses anything sensitive: usage access is only granted by you in Android settings, and the wallpaper is only changed after you confirm. There are no ads or tracking, so no ad consent is needed.",
     "userControls": [
       "Settings > Usage access: open Android settings to allow or remove usage access",
@@ -162,9 +172,10 @@ export const apps: AppConfig[] = [
       "Settings > Default home app: switch to another launcher anytime",
       "Android Settings > Apps > Stillo > Storage > Clear storage: deletes all Stillo data on the device"
     ],
-    "dataRetention": "All data stays on the device until you clear Stillo's storage or uninstall it. If Android backup is turned on for your phone, Android may include Stillo's settings in your own device backup to your Google account; Enlistech cannot access that backup.",
-    "childrenPrivacy": "Stillo is not directed at children under 13 and does not knowingly collect their personal data. It collects no personal data from anyone."
-  },
+    "dataRetention": "All Stillo data stays on the device until you clear Stillo's storage or uninstall it. If Android backup is turned on for your phone, Android may include Stillo's settings in your own device backup to your Google account; Enlistech cannot access that backup. Purchase records are kept by Google Play under its own policy.",
+    "childrenPrivacy": "Stillo is not directed at children under 13 and does not knowingly collect their personal data."
+  }
+  ,
   {
     slug: "appmanager",
     name: "AppManager",
