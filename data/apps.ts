@@ -174,8 +174,104 @@ export const apps: AppConfig[] = [
     ],
     "dataRetention": "All Stillo data stays on the device until you clear Stillo's storage or uninstall it. If Android backup is turned on for your phone, Android may include Stillo's settings in your own device backup to your Google account; Enlistech cannot access that backup. Purchase records are kept by Google Play under its own policy.",
     "childrenPrivacy": "Stillo is not directed at children under 13 and does not knowingly collect their personal data."
-  }
-  ,
+  },
+  {
+    "slug": "awallpaper",
+    "name": "AWallpaper",
+    "description": "Automatic wallpaper changer that rotates your own photos and curated wallpaper packs on a schedule",
+    "developer": "Enlistech",
+    "supportEmail": "support@enlistech.com",
+    "website": "https://legal.enlistech.com",
+    "packageName": "hd.awasome.ui.wallpaper",
+    "category": "Personalization",
+    "icon": "Wallpaper",
+    "version": "1.9.2",
+    "lastUpdated": "December 2026",
+    "permissions": [
+      "Set Wallpaper (to apply the wallpapers you choose or schedule)",
+      "Live wallpaper (only if you pick AWallpaper Live in the system wallpaper picker)",
+      "Access to folders and images you pick (through Android's file picker, read-only, only the ones you choose)",
+      "Internet (only for the Explore tab: loading the wallpaper catalog, previews and the packs you add)",
+      "Notifications (optional, to show a notice when your wallpaper changes)",
+      "Run at startup (to resume your wallpaper schedule after a restart or app update)",
+      "Ignore battery optimizations (optional, only if you tap Exempt from Battery Optimization)",
+      "Write to storage on Android 9 and older (only when you tap Save Copy)",
+      "Google Play Billing (for the optional Pro purchase)"
+    ],
+    "collects": [
+      "Images and folders you add to albums, read on the device to change your wallpaper; images you pick one by one are copied into AWallpaper's private storage, never uploaded",
+      "Wallpapers you add from Explore, downloaded from Enlistech's wallpaper server and stored locally only",
+      "Your albums, linked folders, tags, schedule and effect settings (blur, dim, vignette, scaling), stored locally only",
+      "Wallpaper history (which image was applied, to which screen and when), stored locally only",
+      "Look and feel preferences (theme, dynamic color, glass effect, live wallpaper options), stored locally only",
+      "Whether you own AWallpaper Pro, confirmed by Google Play and stored locally only"
+    ],
+    "sharesData": false,
+    "sharesDataDetails": "AWallpaper does not sell or share your data and has no accounts, ads or analytics. Your photos, albums and settings stay on your device. When you open Explore, the app requests the wallpaper catalog and images from Enlistech's wallpaper server; like any web request, this reveals your IP address and app version to the server, and no personal information or photos are sent. The optional Pro purchase is handled by Google Play, and the Google Play Billing Library may send its own diagnostic data to Google under Google's privacy policy.",
+    "analytics": false,
+    "analyticsProvider": "",
+    "ads": false,
+    "adsProvider": "",
+    "inAppPurchases": true,
+    "inAppPurchasesDetails": "Optional one-time \"AWallpaper Pro\" purchase that unlocks premium wallpaper packs in Explore. Payments are processed entirely by Google Play Billing; AWallpaper never sees or stores your payment details. The app only receives confirmation that you own Pro, keeps that on your device, and lets you restore it on a new device from Explore > AWallpaper Pro > Restore.",
+    "accountRequired": false,
+    "accountDeletion": false,
+    "faqs": [
+      {
+        "question": "Does AWallpaper upload my photos?",
+        "answer": "No. Images and folders you add are read on your device and never uploaded. Images you pick one by one are copied into AWallpaper's private storage so they keep working if Android revokes access to the original."
+      },
+      {
+        "question": "Why does AWallpaper use the internet?",
+        "answer": "Only for the Explore tab, which loads a catalog of wallpaper packs, shows previews and downloads the images you add. Your own photos, albums and schedule work fully offline."
+      },
+      {
+        "question": "Why does AWallpaper ask for folder access?",
+        "answer": "When you link a folder to an album, Android asks you to grant read access to that one folder so AWallpaper can find new images in it. You can remove a folder from the album at any time, and AWallpaper then gives the access back."
+      },
+      {
+        "question": "Why does AWallpaper run at startup?",
+        "answer": "So your wallpaper schedule continues after you restart your phone or the app updates. If you turn the schedule off, nothing runs."
+      },
+      {
+        "question": "Can other apps change my wallpaper through AWallpaper?",
+        "answer": "Only if you turn on Settings > Allow Automation Apps. Then automation apps such as Tasker can ask AWallpaper to switch to the next wallpaper. It is off by default."
+      },
+      {
+        "question": "Do I need an account?",
+        "answer": "No. AWallpaper has no sign-up or login, so there is no account to delete. Your data stays on your device."
+      },
+      {
+        "question": "How do I delete my AWallpaper data?",
+        "answer": "Open Android Settings > Apps > AWallpaper > Storage and tap Clear storage, or uninstall AWallpaper. This removes your albums, tags, copied and downloaded images, history and settings. Your original photos and anything saved with Save Copy are not touched."
+      },
+      {
+        "question": "How does AWallpaper Pro work?",
+        "answer": "AWallpaper is free, including all wallpaper changing features and the free Explore packs. AWallpaper Pro is a one-time purchase, not a subscription, that unlocks premium wallpaper packs. Payment is handled by Google Play. On a new phone, open Explore and tap Restore with the same Google account."
+      }
+    ],
+    "platforms": [
+      "Android"
+    ],
+    "thirdParties": [
+      {
+        "name": "Google Play Billing",
+        "purpose": "Optional AWallpaper Pro purchase and its diagnostics",
+        "policyUrl": "https://policies.google.com/privacy"
+      }
+    ],
+    "consent": "AWallpaper only reads the images and folders you pick in Android's file picker, asks before showing notifications, and only asks to skip battery optimization when you tap that option. Automation access is off until you turn it on. There are no ads or tracking, so no ad consent is needed.",
+    "userControls": [
+      "Album > remove a folder or image: stops AWallpaper from reading it and gives folder access back",
+      "Changer tab: turn the wallpaper schedule on or off",
+      "Settings > Wallpaper Change Notification: turn change notifications off",
+      "Settings > Allow Automation Apps: allow or block other apps from changing your wallpaper",
+      "Settings > History > Clear: delete your wallpaper history",
+      "Android Settings > Apps > AWallpaper > Storage > Clear storage: deletes all AWallpaper data on the device"
+    ],
+    "dataRetention": "All AWallpaper data stays on the device until you delete it in the app, clear AWallpaper's storage or uninstall it. AWallpaper's data is excluded from Android backup and device transfer. Enlistech's wallpaper server may keep standard request logs, such as IP addresses, for a limited time to keep the service secure; they are not linked to you. Purchase records are kept by Google Play under its own policy.",
+    "childrenPrivacy": "AWallpaper is not directed at children under 13 and does not knowingly collect their personal data."
+  },
   {
     slug: "appmanager",
     name: "AppManager",
@@ -320,8 +416,7 @@ export const apps: AppConfig[] = [
     ],
     dataRetention: "Widget settings, notes, photos and habit data stay on the device until you remove the widget, clear app data or uninstall. Cached weather is refreshed about once an hour while a weather widget is placed. Open-Meteo handles request data under its own terms.",
     childrenPrivacy: "Enlistech Widgets is not directed at children under 13 and does not knowingly collect their personal data."
-  }
-  ,
+  },
   {
     slug: "datamanager",
     name: "Data Usage Manager",
