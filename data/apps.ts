@@ -418,6 +418,91 @@ export const apps: AppConfig[] = [
     childrenPrivacy: "Enlistech Widgets is not directed at children under 13 and does not knowingly collect their personal data."
   },
   {
+    slug: "depthclock",
+    name: "Depth Clock",
+    description: "Live wallpaper clock layered behind your photos with on-device AI subject depth, custom fonts, and glass effects",
+    developer: "Enlistech",
+    supportEmail: "support@enlistech.com",
+    website: "https://legal.enlistech.com",
+    packageName: "com.enlistech.depthclock",
+    category: "Personalization",
+    icon: "Clock",
+    version: "1.0.0",
+    lastUpdated: "December 2026",
+
+    permissions: [
+      "Internet",
+      "Network State",
+      "Live Wallpaper (BIND_WALLPAPER)"
+    ],
+
+    collects: [
+      "Photos you pick, subject cutout masks, and saved wallpaper designs, stored locally on your device only",
+      "Clock styling, font, layout, color, filter, lock screen assignment, and shuffle preferences, stored locally on your device (lightweight styling preferences may be included in Android Auto Backup)",
+      "Optional battery level and next alarm time, read locally from Android system services only when enabled to display on your wallpaper (never stored or sent anywhere)",
+      "Optional accelerometer tilt data, read locally in real time only while the wallpaper is visible and 3D parallax is enabled (never stored or sent anywhere)",
+      "Purchase entitlement confirmation for the optional Pro unlock, handled by Google Play Billing",
+      "Limited technical diagnostics and model-download telemetry, collected by Google Play Services / ML Kit to deliver and run the on-device subject segmentation model"
+    ],
+
+    sharesData: false,
+    sharesDataDetails: "Depth Clock does not sell or share your personal data, contains no ads, and has no servers of its own. All photo processing and AI subject segmentation run locally on your device. Google Play Services (for ML Kit model delivery) and Google Play Billing (for optional Pro purchases) process limited technical or purchase information under Google's own privacy policy.",
+    analytics: false,
+    analyticsProvider: "",
+    ads: false,
+    adsProvider: "",
+    inAppPurchases: true,
+    inAppPurchasesDetails: "Optional one-time \"Depth Clock Pro\" purchase (product ID: pro_unlock) that permanently unlocks frosted glass clock finish, all 8 fonts, 3D tilt parallax, unlimited saved designs, and auto-shuffle. Payments are processed entirely by Google Play Billing; Depth Clock never sees or stores your payment details. The app only receives confirmation of your purchase status, caches it locally, and automatically restores or syncs it with Google Play on the same account.",
+    accountRequired: false,
+    accountDeletion: false,
+    faqs: [
+      {
+        question: "Does Depth Clock upload my photos to a server?",
+        answer: "No. Depth Clock uses the Android Photo Picker so you only grant access to the photo you choose, and subject cutout detection runs entirely on your device using Google ML Kit. Your photos and saved designs are never uploaded to Enlistech servers."
+      },
+      {
+        question: "Why does Depth Clock use internet access if editing is offline?",
+        answer: "Internet access is included by Google Play Services and Google Play Billing solely to download the on-device ML Kit subject segmentation model and to verify or restore the optional Pro purchase. Your photos are not sent over the internet."
+      },
+      {
+        question: "Does Depth Clock access my whole photo gallery?",
+        answer: "No. It uses Android's built-in Photo Picker, so it does not request broad photo or storage permissions and can only access the specific image you pick."
+      },
+      {
+        question: "What happens when I enable Battery, Next Alarm, or 3D Parallax?",
+        answer: "Those values are read locally in real time strictly to render your wallpaper. Battery level and alarm time are never stored or transmitted, and the accelerometer is only active while your live wallpaper is visible with 3D parallax enabled."
+      },
+      {
+        question: "What happens when I share a wallpaper?",
+        answer: "A PNG copy is generated locally on your device and shared through Android's system share sheet only when you tap Share. Depth Clock does not upload shared images anywhere."
+      },
+      {
+        question: "Do I need an account?",
+        answer: "No. Depth Clock has no sign-up or login, so there is no account to delete. Uninstalling the app or clearing its storage permanently deletes all local photos, cutouts, designs, and preferences."
+      },
+      {
+        question: "How does the Depth Clock Pro purchase work?",
+        answer: "It is an optional one-time purchase with no subscription and no ads. Payment is handled by Google Play. When you install Depth Clock on a new device with the same Google account, Pro is automatically restored through Google Play Billing."
+      }
+    ],
+
+    platforms: ["Android"],
+    thirdParties: [
+      { name: "Google Play Services / ML Kit Subject Segmentation", purpose: "On-device AI subject cutout and model delivery", policyUrl: "https://policies.google.com/privacy" },
+      { name: "Google Play Billing", purpose: "Optional one-time Pro purchase and restore", policyUrl: "https://policies.google.com/privacy" }
+    ],
+    consent: "Depth Clock displays no ads and performs no cross-app tracking, so no ad consent banner is required.",
+    userControls: [
+      "Home > Saved designs > Delete icon: removes any saved wallpaper design from your device",
+      "Editor > More > Reset all styles: restores default clock and photo styling",
+      "Editor > Photo > 3D parallax toggle: enables or disables live accelerometer reading",
+      "Editor > Info toggles: enables or disables local date, battery, and next alarm display",
+      "Android Settings > Apps > Depth Clock > Storage > Clear storage (or uninstall): deletes all local photos, cutouts, designs, and preferences"
+    ],
+    dataRetention: "Photos, cutouts, saved designs, and preferences stay on your device until you delete them or uninstall the app. Purchase records and limited ML Kit / Play Services diagnostics are retained by Google under its own privacy policy.",
+    childrenPrivacy: "Depth Clock is not directed at children under 13 and does not knowingly collect their personal data."
+  },
+  {
     slug: "datamanager",
     name: "Data Usage Manager",
     description: "Advanced Data Usage Monitor & Network Statistics Tracker",
