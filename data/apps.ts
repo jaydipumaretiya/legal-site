@@ -562,6 +562,89 @@ export const apps: AppConfig[] = [
     ]
   },
   {
+  "slug": "glass-icons",
+  "name": "Glass Icons",
+  "description": "Liquid-glass icon pack with 135 crafted icons, search, preview, and quick launcher apply",
+  "developer": "Enlistech",
+  "supportEmail": "support@enlistech.com",
+  "website": "https://legal.enlistech.com",
+  "packageName": "com.enlistech.glassicons",
+  "category": "Personalization",
+  "icon": "Sparkles",
+  "version": "1.0.0",
+  "lastUpdated": "December 2026",
+  "permissions": [
+    "Internet (only when you choose to send icon requests directly to our request server)",
+    "See installed apps that can be launched (narrow package visibility for the Request tab)",
+    "Check supported launchers (package visibility for Nova, Lawnchair, Niagara, Smart Launcher, Action Launcher, Apex, and ADW)"
+  ],
+  "collects": [
+    "List of launchable apps installed on your device, read on the device to show which apps do not have an icon yet, never stored or uploaded automatically",
+    "Whether supported launcher apps are installed, checked locally on the device only",
+    "Component identifier (package/activity name) and display label of apps you explicitly select and submit from the Request tab (only when direct submission is enabled; otherwise handed to your chosen app via Android's share sheet)",
+    "IP address processed transiently by Cloudflare for rate limiting (10 requests per 60 seconds) when you submit a direct icon request, never stored in our database"
+  ],
+  "sharesData": false,
+  "sharesDataDetails": "Glass Icons does not sell or share your data and has no accounts, ads, or analytics. Installed apps and supported launchers are read locally on your device. If direct icon requests are enabled and you tap Send on the Request tab, the app sends only the apps you selected (component identifier and display label) over HTTPS to Enlistech's Cloudflare Worker and D1 database to count votes and prioritize new icons. Otherwise, tapping Share opens Android's standard share sheet so you choose where to send the text.",
+  "analytics": false,
+  "analyticsProvider": "",
+  "ads": false,
+  "adsProvider": "",
+  "inAppPurchases": false,
+  "inAppPurchasesDetails": "",
+  "accountRequired": false,
+  "accountDeletion": false,
+  "faqs": [
+    {
+      "question": "Does Glass Icons upload my installed apps automatically?",
+      "answer": "No. The app inspects launchable apps strictly on your device to list apps that do not have an icon yet. Nothing is ever sent in the background or without you selecting apps and tapping Send or Share."
+    },
+    {
+      "question": "What is sent when I submit an icon request?",
+      "answer": "Only the component identifier (package name and launcher activity name) and display label of the specific apps you checked. No name, email, device ID, advertising ID, location, or unchecked apps are sent."
+    },
+    {
+      "question": "What if I use the Share button instead of Send?",
+      "answer": "When direct submission is not configured or fails, Glass Icons opens Android's standard share sheet with the selected apps' text so you decide whether and where to send it."
+    },
+    {
+      "question": "Does this policy cover Dark, Clear, and Tinted variants?",
+      "answer": "Yes. Glass Icons (com.enlistech.glassicons), Glass Icons Dark (.dark), Glass Icons Clear (.clear), and Glass Icons Tinted (.tinted) share the same privacy practices and permissions."
+    },
+    {
+      "question": "Why does Glass Icons ask to see installed apps?",
+      "answer": "Android requires package visibility declarations so the Request tab can find launchable apps missing an icon and the Apply tab can detect supported launchers. Glass Icons uses narrow <queries> rules instead of QUERY_ALL_PACKAGES."
+    },
+    {
+      "question": "Do I need an account?",
+      "answer": "No. Glass Icons has no sign-up, login, ads, analytics, or in-app purchases, and Android auto-backup is disabled."
+    },
+    {
+      "question": "How is my data stored and how can I delete it?",
+      "answer": "Glass Icons does not store personal data on your device or attach any user identifier to icon request votes. To reset or remove the app locally, uninstall it or clear its storage in Android Settings. Request entries on the server contain only generic app component names and aggregate vote counts, which cannot be tied back to an individual user."
+    }
+  ],
+  "platforms": [
+    "Android"
+  ],
+  "thirdParties": [
+    {
+      "name": "Cloudflare Workers & D1",
+      "purpose": "Receives optional user-initiated icon requests (component, label, vote count) and provides transient IP-based rate limiting",
+      "policyUrl": "https://www.cloudflare.com/privacypolicy/"
+    }
+  ],
+  "consent": "Glass Icons never sends data automatically. Icon requests are submitted only after you manually select apps and tap Send (or choose a destination in Android's share sheet). There are no ads or tracking, so no ad consent is needed.",
+  "userControls": [
+    "Request tab checkboxes: choose exactly which apps (if any) to include in a request",
+    "Request tab Clear button: deselect all apps before sending or sharing",
+    "Android share sheet: cancel or choose where to send requests when using Share fallback",
+    "Android Settings > Apps > Glass Icons > Uninstall (or Storage > Clear storage): removes the app completely"
+  ],
+  "dataRetention": "Glass Icons stores no personal data on your device, and Android auto-backup is disabled (allowBackup=false). When direct icon requests are enabled, only generic component identifiers, app labels, aggregate vote counts, and a done flag are stored in Cloudflare D1 with no user identifier attached; completed entries may be removed during maintenance. Rate-limit IP checks are transient and not saved in the database.",
+  "childrenPrivacy": "Glass Icons is not directed at children under 13 and does not knowingly collect their personal data."
+  },
+  {
     slug: "typeflow",
     name: "TypeFlow: Phone Keyboard for TV",
     description: "Seamless wireless keyboard, voice dictation, and smart remote typing tool for Android TV & Google TV.",
